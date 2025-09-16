@@ -1,0 +1,118 @@
+body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      margin: 20px;
+    }
+    .menu-switcher {
+      margin: 20px;
+    }
+    .menu-switcher button {
+      margin: 5px;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #ff00ff, #00ffff);
+      color: white;
+      box-shadow: 0 0 10px #00ffff;
+      transition: 0.3s;
+    }
+    .menu-switcher button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ff00ff;
+    }
+
+    /* Common navbar styling */
+    nav {
+      display: none;
+      padding: 15px;
+    }
+    nav.active {
+      display: block;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    /* Neon Glow Navbar */
+    .navbar.neon {
+      background: #0d0d0d;
+    }
+    .navbar.neon a {
+      color: #fff;
+      position: relative;
+      padding: 5px 10px;
+    }
+    .navbar.neon a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -5px;
+      width: 100%;
+      height: 3px;
+      background: #00ffff;
+      transform: scaleX(0);
+      transition: transform 0.3s ease-in-out;
+    }
+    .navbar.neon a:hover::after {
+      transform: scaleX(1);
+      box-shadow: 0 0 15px #00ffff;
+    }
+
+    /* Gradient Glow Navbar */
+    .navbar.gradient {
+      background: linear-gradient(90deg, #ff00ff, #00ffff, #ffcc00);
+    }
+    .navbar.gradient a {
+      color: #000;
+      font-weight: bold;
+      padding: 8px 15px;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.2);
+    }
+    .navbar.gradient a:hover {
+      background: rgba(255,255,255,0.7);
+      box-shadow: 0 0 15px #fff;
+    }
+
+    /* Vibrant Border Animation Navbar */
+    .navbar.border-animate {
+      background: #111;
+    }
+    .navbar.border-animate a {
+      color: #fff;
+      padding: 10px 15px;
+      border: 2px solid transparent;
+      position: relative;
+    }
+    .navbar.border-animate a::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: 2px solid #ff00ff;
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+    }
+    .navbar.border-animate a:hover::before {
+      transform: scaleX(1);
+      box-shadow: 0 0 10px #ff00ff;
+    }
